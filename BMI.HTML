@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>Kalkulator</title>
+  
+  <!-- HTML -->
+  
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="www.css">
+</head>
+
+<body>
+  
+  <div class="card">
+    <h2>Kalkulator BMI</h2>
+    
+    <form onsubmit="cekKelulusan(); return false;">
+      <input type="number" id="nilai" placeholder="Tinggi Badan">
+      <input type="number" id="hadir" placeholder="Berat Badan">
+      <button type="submit">Hitung BMI</button>
+      <button type="submit" onblur="reset()">Reset</button>
+    </form>
+    <p id="hasil">hasil akan muncul disini:)</p>
+    <a href="index.html">index</a>
+    
+  </div>
+  <script src="main2.js"></script>
+</body>
+
+</html>
